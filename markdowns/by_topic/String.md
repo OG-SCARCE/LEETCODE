@@ -1,4 +1,4 @@
-# [String](<https://leetcode.com/tag/String/>) (80 completed)
+# [String](<https://leetcode.com/tag/String/>) (83 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -58,6 +58,9 @@
 |  500 | [Keyboard Row](<https://leetcode.com/problems/keyboard-row>)                                                                                                 | Easy    |                  | [solution](<../_500. Keyboard Row.md>)                                                  | java        | Nov 13, 2026    |
 |  504 | [Base 7](<https://leetcode.com/problems/base-7>)                                                                                                             | Easy    |                  | [solution](<../_504. Base 7.md>)                                                        | java        | Nov 18, 2026    |
 |  516 | [Longest Palindromic Subsequence](<https://leetcode.com/problems/longest-palindromic-subsequence>)                                                           | Medium  |                  | [solution](<../_516. Longest Palindromic Subsequence.md>)                               | java        | Sep 16, 2026    |
+|  520 | [Detect Capital](<https://leetcode.com/problems/detect-capital>)                                                                                             | Easy    |                  | [solution](<../_520. Detect Capital.md>)                                                | java        | Nov 21, 2026    |
+|  521 | [Longest Uncommon Subsequence I](<https://leetcode.com/problems/longest-uncommon-subsequence-i>)                                                             | Easy    |                  | [solution](<../_521. Longest Uncommon Subsequence I.md>)                                | java        | Nov 23, 2026    |
+|  541 | [Reverse String II](<https://leetcode.com/problems/reverse-string-ii>)                                                                                       | Easy    |                  | [solution](<../_541. Reverse String II.md>)                                             | java        | Nov 28, 2026    |
 |  583 | [Delete Operation for Two Strings](<https://leetcode.com/problems/delete-operation-for-two-strings>)                                                         | Medium  |                  | [solution](<../_583. Delete Operation for Two Strings.md>)                              | java        | Sep 23, 2026    |
 | 1078 | [Occurrences After Bigram](<https://leetcode.com/problems/occurrences-after-bigram>)                                                                         | Easy    |                  | [solution](<../_1078. Occurrences After Bigram.md>)                                     | java        | Oct 08, 2026    |
 | 1234 | [Replace the Substring for Balanced String](<https://leetcode.com/problems/replace-the-substring-for-balanced-string>)                                       | Medium  |                  | [solution](<../_1234. Replace the Substring for Balanced String.md>)                    | java        | Jul 05, 2026    |

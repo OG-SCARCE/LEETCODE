@@ -1,4 +1,4 @@
-# Hard Questions (34)
+# Hard Questions (36)
 
 *[Back to top](<../README.md>)*
 
@@ -30,6 +30,7 @@
 | 3347 | [Maximum Frequency of an Element After Performing Operations II](<https://leetcode.com/problems/maximum-frequency-of-an-element-after-performing-operations-ii>) | Hard    |        | [solution](<_3347. Maximum Frequency of an Element After Performing Operations II.md>) | java        | Aug 20, 2026    |
 | 3405 | [Count the Number of Arrays with K Matching Adjacent Elements](<https://leetcode.com/problems/count-the-number-of-arrays-with-k-matching-adjacent-elements>)     | Hard    |        | [solution](<_3405. Count the Number of Arrays with K Matching Adjacent Elements.md>)   | java        | May 27, 2026    |
 | 3435 | [Frequencies of Shortest Supersequences](<https://leetcode.com/problems/frequencies-of-shortest-supersequences>)                                                 | Hard    |        | [solution](<_3435. Frequencies of Shortest Supersequences.md>)                         | java        | May 30, 2026    |
+| 3625 | [Count Number of Trapezoids II](<https://leetcode.com/problems/count-number-of-trapezoids-ii>)                                                                   | Hard    |        | [solution](<_3625. Count Number of Trapezoids II.md>)                                  | java        | Nov 26, 2026    |
 | 3812 | [Minimum Edge Toggles on a Tree](<https://leetcode.com/problems/minimum-edge-toggles-on-a-tree>)                                                                 | Hard    |        | [solution](<_3812. Minimum Edge Toggles on a Tree.md>)                                 | java        | Jul 28, 2026    |
 | 3859 | [Count Subarrays With K Distinct Integers](<https://leetcode.com/problems/count-subarrays-with-k-distinct-integers>)                                             | Hard    |        | [solution](<_3859. Count Subarrays With K Distinct Integers.md>)                       | java        | Jul 25, 2026    |
 | 3869 | [Count Fancy Numbers in a Range](<https://leetcode.com/problems/count-fancy-numbers-in-a-range>)                                                                 | Hard    |        | [solution](<_3869. Count Fancy Numbers in a Range.md>)                                 | java        | Sep 24, 2026    |
@@ -40,3 +41,4 @@
 | 4005 | [Minimum Operations to Make Array Equal III](<https://leetcode.com/problems/minimum-operations-to-make-array-equal-iii>)                                         | Hard    |        | [solution](<_4005. Minimum Operations to Make Array Equal III.md>)                     | java        | Jun 09, 2026    |
 | 4007 | [Widest Possible Fence](<https://leetcode.com/problems/widest-possible-fence>)                                                                                   | Hard    |        | [solution](<_4007. Widest Possible Fence.md>)                                          | java        | Jun 10, 2026    |
 | 4033 | [Valid K-Unique Subarrays I](<https://leetcode.com/problems/valid-k-unique-subarrays-i>)                                                                         | Hard    |        | [solution](<_4033. Valid K-Unique Subarrays I.md>)                                     | java        | Aug 15, 2026    |
+| 4128 | [Weighted Range Sum Queries](<https://leetcode.com/problems/weighted-range-sum-queries>)                                                                         | Hard    |        | [solution](<_4128. Weighted Range Sum Queries.md>)                                     | java        | Jun 05, 2026    |

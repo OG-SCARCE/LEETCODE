@@ -1,4 +1,4 @@
-# Medium Questions (172)
+# Medium Questions (173)
 
 *[Back to top](<../README.md>)*
 
@@ -116,6 +116,7 @@
 |  300 | [Longest Increasing Subsequence](<https://leetcode.com/problems/longest-increasing-subsequence>)                                                             | Medium  | B75, N150        | [solution](<_300. Longest Increasing Subsequence.md>)                                | java        | Sep 19, 2026    |
 |  486 | [Predict the Winner](<https://leetcode.com/problems/predict-the-winner>)                                                                                     | Medium  | Daily            | [solution](<_486. Predict the Winner.md>)                                            | java        | Aug 01, 2026    |
 |  516 | [Longest Palindromic Subsequence](<https://leetcode.com/problems/longest-palindromic-subsequence>)                                                           | Medium  |                  | [solution](<_516. Longest Palindromic Subsequence.md>)                               | java        | Sep 16, 2026    |
+|  547 | [Number of Provinces](<https://leetcode.com/problems/number-of-provinces>)                                                                                   | Medium  |                  | [solution](<_547. Number of Provinces.md>)                                           | java        | Nov 28, 2026    |
 |  583 | [Delete Operation for Two Strings](<https://leetcode.com/problems/delete-operation-for-two-strings>)                                                         | Medium  |                  | [solution](<_583. Delete Operation for Two Strings.md>)                              | java        | Sep 23, 2026    |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                                 | Medium  |                  | [solution](<_646. Maximum Length of Pair Chain.md>)                                  | java        | Sep 26, 2026    |
 |  740 | [Delete and Earn](<https://leetcode.com/problems/delete-and-earn>)                                                                                           | Medium  |                  | [solution](<_740. Delete and Earn.md>)                                               | java        | Sep 08, 2026    |

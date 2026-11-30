@@ -1,4 +1,4 @@
-# [Array](<https://leetcode.com/tag/Array/>) (158 completed)
+# [Array](<https://leetcode.com/tag/Array/>) (159 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -141,6 +141,7 @@
 | 3583 | [Count Special Triplets](<https://leetcode.com/problems/count-special-triplets>)                                                                                 | Medium  |                  | [solution](<../_3583. Count Special Triplets.md>)                                         | java        | Jul 17, 2026    |
 | 3584 | [Maximum Product of First and Last Elements of a Subsequence](<https://leetcode.com/problems/maximum-product-of-first-and-last-elements-of-a-subsequence>)       | Medium  |                  | [solution](<../_3584. Maximum Product of First and Last Elements of a Subsequence.md>)    | java        | Aug 08, 2026    |
 | 3606 | [Coupon Code Validator](<https://leetcode.com/problems/coupon-code-validator>)                                                                                   | Easy    |                  | [solution](<../_3606. Coupon Code Validator.md>)                                          | java        | May 29, 2026    |
+| 3625 | [Count Number of Trapezoids II](<https://leetcode.com/problems/count-number-of-trapezoids-ii>)                                                                   | Hard    |                  | [solution](<../_3625. Count Number of Trapezoids II.md>)                                  | java        | Nov 26, 2026    |
 | 3635 | [Earliest Finish Time for Land and Water Rides II](<https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-ii>)                             | Medium  |                  | [solution](<../_3635. Earliest Finish Time for Land and Water Rides II.md>)               | java        | Aug 07, 2026    |
 | 3644 | [Maximum K to Sort a Permutation](<https://leetcode.com/problems/maximum-k-to-sort-a-permutation>)                                                               | Medium  |                  | [solution](<../_3644. Maximum K to Sort a Permutation.md>)                                | java        | Nov 14, 2026    |
 | 3799 | [Word Squares II](<https://leetcode.com/problems/word-squares-ii>)                                                                                               | Medium  |                  | [solution](<../_3799. Word Squares II.md>)                                                | java        | Sep 11, 2026    |

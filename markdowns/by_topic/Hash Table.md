@@ -1,4 +1,4 @@
-# [Hash Table](<https://leetcode.com/tag/Hash-Table/>) (66 completed)
+# [Hash Table](<https://leetcode.com/tag/Hash-Table/>) (67 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -61,6 +61,7 @@
 | 3408 | [Design Task Manager](<https://leetcode.com/problems/design-task-manager>)                                                                                   | Medium  |           | [solution](<../_3408. Design Task Manager.md>)                                          | java        | May 26, 2026    |
 | 3583 | [Count Special Triplets](<https://leetcode.com/problems/count-special-triplets>)                                                                             | Medium  |           | [solution](<../_3583. Count Special Triplets.md>)                                       | java        | Jul 17, 2026    |
 | 3606 | [Coupon Code Validator](<https://leetcode.com/problems/coupon-code-validator>)                                                                               | Easy    |           | [solution](<../_3606. Coupon Code Validator.md>)                                        | java        | May 29, 2026    |
+| 3625 | [Count Number of Trapezoids II](<https://leetcode.com/problems/count-number-of-trapezoids-ii>)                                                               | Hard    |           | [solution](<../_3625. Count Number of Trapezoids II.md>)                                | java        | Nov 26, 2026    |
 | 3804 | [Number of Centered Subarrays](<https://leetcode.com/problems/number-of-centered-subarrays>)                                                                 | Medium  |           | [solution](<../_3804. Number of Centered Subarrays.md>)                                 | java        | Jul 23, 2026    |
 | 3805 | [Count Caesar Cipher Pairs](<https://leetcode.com/problems/count-caesar-cipher-pairs>)                                                                       | Medium  |           | [solution](<../_3805. Count Caesar Cipher Pairs.md>)                                    | java        | Jul 21, 2026    |
 | 3811 | [Number of Alternating XOR Partitions](<https://leetcode.com/problems/number-of-alternating-xor-partitions>)                                                 | Medium  |           | [solution](<../_3811. Number of Alternating XOR Partitions.md>)                         | java        | Sep 25, 2026    |
