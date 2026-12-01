@@ -4,7 +4,7 @@
 
 ------
 
-- [Array](<by_topic/Array.md>) (159 completed)
+- [Array](<by_topic/Array.md>) (160 completed)
 - [String](<by_topic/String.md>) (83 completed)
 - [Hash Table](<by_topic/Hash Table.md>) (67 completed)
 - [Math](<by_topic/Math.md>) (59 completed)
@@ -12,14 +12,14 @@
 - [Tree](<by_topic/Tree.md>) (44 completed)
 - [Two Pointers](<by_topic/Two Pointers.md>) (42 completed)
 - [Sorting](<by_topic/Sorting.md>) (41 completed)
-- [Depth-First Search](<by_topic/Depth-First Search.md>) (36 completed)
+- [Depth-First Search](<by_topic/Depth-First Search.md>) (37 completed)
 - [Binary Tree](<by_topic/Binary Tree.md>) (36 completed)
 - [Bit Manipulation](<by_topic/Bit Manipulation.md>) (30 completed)
 - [Binary Search](<by_topic/Binary Search.md>) (29 completed)
+- [Breadth-First Search](<by_topic/Breadth-First Search.md>) (25 completed)
 - [Linked List](<by_topic/Linked List.md>) (24 completed)
-- [Breadth-First Search](<by_topic/Breadth-First Search.md>) (24 completed)
+- [Matrix](<by_topic/Matrix.md>) (22 completed)
 - [Backtracking](<by_topic/Backtracking.md>) (21 completed)
-- [Matrix](<by_topic/Matrix.md>) (21 completed)
 - [Greedy](<by_topic/Greedy.md>) (19 completed)
 - [Stack](<by_topic/Stack.md>) (18 completed)
 - [Simulation](<by_topic/Simulation.md>) (15 completed)
