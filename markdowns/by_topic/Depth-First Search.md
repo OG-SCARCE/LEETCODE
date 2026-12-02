@@ -1,4 +1,4 @@
-# [Depth-First Search](<https://leetcode.com/tag/Depth-First-Search/>) (37 completed)
+# [Depth-First Search](<https://leetcode.com/tag/Depth-First-Search/>) (38 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -32,6 +32,7 @@
 |  463 | [Island Perimeter](<https://leetcode.com/problems/island-perimeter>)                                                                             | Easy    |           | [solution](<../_463. Island Perimeter.md>)                                        | java        | Nov 05, 2026    |
 |  501 | [Find Mode in Binary Search Tree](<https://leetcode.com/problems/find-mode-in-binary-search-tree>)                                               | Easy    |           | [solution](<../_501. Find Mode in Binary Search Tree.md>)                         | java        | Nov 17, 2026    |
 |  530 | [Minimum Absolute Difference in BST](<https://leetcode.com/problems/minimum-absolute-difference-in-bst>)                                         | Easy    |           | [solution](<../_530. Minimum Absolute Difference in BST.md>)                      | java        | Nov 23, 2026    |
+|  543 | [Diameter of Binary Tree](<https://leetcode.com/problems/diameter-of-binary-tree>)                                                               | Easy    | N150      | [solution](<../_543. Diameter of Binary Tree.md>)                                 | java        | Dec 01, 2026    |
 |  547 | [Number of Provinces](<https://leetcode.com/problems/number-of-provinces>)                                                                       | Medium  |           | [solution](<../_547. Number of Provinces.md>)                                     | java        | Nov 28, 2026    |
 |  733 | [Flood Fill](<https://leetcode.com/problems/flood-fill>)                                                                                         | Easy    |           | [solution](<../_733. Flood Fill.md>)                                              | java        | Dec 01, 2026    |
 | 1022 | [Sum of Root To Leaf Binary Numbers](<https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers>)                                         | Easy    |           | [solution](<../_1022. Sum of Root To Leaf Binary Numbers.md>)                     | java        | Sep 22, 2026    |

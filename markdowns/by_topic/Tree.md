@@ -1,4 +1,4 @@
-# [Tree](<https://leetcode.com/tag/Tree/>) (44 completed)
+# [Tree](<https://leetcode.com/tag/Tree/>) (45 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -39,6 +39,7 @@
 |  404 | [Sum of Left Leaves](<https://leetcode.com/problems/sum-of-left-leaves>)                                                                                 | Easy    |           | [solution](<../_404. Sum of Left Leaves.md>)                                         | java        | Oct 14, 2026    |
 |  501 | [Find Mode in Binary Search Tree](<https://leetcode.com/problems/find-mode-in-binary-search-tree>)                                                       | Easy    |           | [solution](<../_501. Find Mode in Binary Search Tree.md>)                            | java        | Nov 17, 2026    |
 |  530 | [Minimum Absolute Difference in BST](<https://leetcode.com/problems/minimum-absolute-difference-in-bst>)                                                 | Easy    |           | [solution](<../_530. Minimum Absolute Difference in BST.md>)                         | java        | Nov 23, 2026    |
+|  543 | [Diameter of Binary Tree](<https://leetcode.com/problems/diameter-of-binary-tree>)                                                                       | Easy    | N150      | [solution](<../_543. Diameter of Binary Tree.md>)                                    | java        | Dec 01, 2026    |
 | 1022 | [Sum of Root To Leaf Binary Numbers](<https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers>)                                                 | Easy    |           | [solution](<../_1022. Sum of Root To Leaf Binary Numbers.md>)                        | java        | Sep 22, 2026    |
 | 1522 | [Diameter of N-Ary Tree](<https://leetcode.com/problems/diameter-of-n-ary-tree>)                                                                         | Medium  |           | [solution](<../_1522. Diameter of N-Ary Tree.md>)                                    | java        | Aug 03, 2026    |
 | 1617 | [Count Subtrees With Max Distance Between Cities](<https://leetcode.com/problems/count-subtrees-with-max-distance-between-cities>)                       | Hard    |           | [solution](<../_1617. Count Subtrees With Max Distance Between Cities.md>)           | java        | Aug 10, 2026    |

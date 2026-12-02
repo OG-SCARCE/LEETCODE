@@ -1,4 +1,4 @@
-# [Binary Tree](<https://leetcode.com/tag/Binary-Tree/>) (36 completed)
+# [Binary Tree](<https://leetcode.com/tag/Binary-Tree/>) (37 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -39,6 +39,7 @@
 |  404 | [Sum of Left Leaves](<https://leetcode.com/problems/sum-of-left-leaves>)                                                                                 | Easy    |           | [solution](<../_404. Sum of Left Leaves.md>)                                         | java        | Oct 14, 2026    |
 |  501 | [Find Mode in Binary Search Tree](<https://leetcode.com/problems/find-mode-in-binary-search-tree>)                                                       | Easy    |           | [solution](<../_501. Find Mode in Binary Search Tree.md>)                            | java        | Nov 17, 2026    |
 |  530 | [Minimum Absolute Difference in BST](<https://leetcode.com/problems/minimum-absolute-difference-in-bst>)                                                 | Easy    |           | [solution](<../_530. Minimum Absolute Difference in BST.md>)                         | java        | Nov 23, 2026    |
+|  543 | [Diameter of Binary Tree](<https://leetcode.com/problems/diameter-of-binary-tree>)                                                                       | Easy    | N150      | [solution](<../_543. Diameter of Binary Tree.md>)                                    | java        | Dec 01, 2026    |
 | 1022 | [Sum of Root To Leaf Binary Numbers](<https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers>)                                                 | Easy    |           | [solution](<../_1022. Sum of Root To Leaf Binary Numbers.md>)                        | java        | Sep 22, 2026    |
 | 2236 | [Root Equals Sum of Children](<https://leetcode.com/problems/root-equals-sum-of-children>)                                                               | Easy    |           | [solution](<../_2236. Root Equals Sum of Children.md>)                               | java        | Jun 14, 2026    |
 | 2265 | [Count Nodes Equal to Average of Subtree](<https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree>)                                       | Medium  | Daily     | [solution](<../_2265. Count Nodes Equal to Average of Subtree.md>)                   | java        | Jun 08, 2026    |
