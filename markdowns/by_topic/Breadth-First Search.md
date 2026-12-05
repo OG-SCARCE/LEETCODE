@@ -1,4 +1,4 @@
-# [Breadth-First Search](<https://leetcode.com/tag/Breadth-First-Search/>) (25 completed)
+# [Breadth-First Search](<https://leetcode.com/tag/Breadth-First-Search/>) (26 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -27,6 +27,7 @@
 |  733 | [Flood Fill](<https://leetcode.com/problems/flood-fill>)                                                                                         | Easy    |           | [solution](<../_733. Flood Fill.md>)                                              | java        | Dec 01, 2026    |
 |  909 | [Snakes and Ladders](<https://leetcode.com/problems/snakes-and-ladders>)                                                                         | Medium  |           | [solution](<../_909. Snakes and Ladders.md>)                                      | java        | Aug 03, 2026    |
 |  967 | [Numbers With Same Consecutive Differences](<https://leetcode.com/problems/numbers-with-same-consecutive-differences>)                           | Medium  |           | [solution](<../_967. Numbers With Same Consecutive Differences.md>)               | java        | Oct 13, 2026    |
+| 1036 | [Escape a Large Maze](<https://leetcode.com/problems/escape-a-large-maze>)                                                                       | Hard    |           | [solution](<../_1036. Escape a Large Maze.md>)                                    | java        | Dec 04, 2026    |
 | 1129 | [Shortest Path with Alternating Colors](<https://leetcode.com/problems/shortest-path-with-alternating-colors>)                                   | Medium  |           | [solution](<../_1129. Shortest Path with Alternating Colors.md>)                  | java        | Sep 26, 2026    |
 | 1466 | [Reorder Routes to Make All Paths Lead to the City Zero](<https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero>) | Medium  |           | [solution](<../_1466. Reorder Routes to Make All Paths Lead to the City Zero.md>) | java        | May 24, 2026    |
 | 3376 | [Minimum Time to Break Locks I](<https://leetcode.com/problems/minimum-time-to-break-locks-i>)                                                   | Medium  |           | [solution](<../_3376. Minimum Time to Break Locks I.md>)                          | java        | May 29, 2026    |
