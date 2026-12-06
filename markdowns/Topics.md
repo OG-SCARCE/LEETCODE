@@ -5,7 +5,7 @@
 ------
 
 - [Array](<by_topic/Array.md>) (161 completed)
-- [String](<by_topic/String.md>) (83 completed)
+- [String](<by_topic/String.md>) (84 completed)
 - [Hash Table](<by_topic/Hash Table.md>) (68 completed)
 - [Math](<by_topic/Math.md>) (59 completed)
 - [Dynamic Programming](<by_topic/Dynamic Programming.md>) (49 completed)
