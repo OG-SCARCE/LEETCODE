@@ -1,4 +1,4 @@
-# Medium Questions (173)
+# Medium Questions (176)
 
 *[Back to top](<../README.md>)*
 
@@ -46,6 +46,7 @@
 |   62 | [Unique Paths](<https://leetcode.com/problems/unique-paths>)                                                                                                 | Medium  | B75, N150        | [solution](<_62. Unique Paths.md>)                                                   | java        | May 21, 2026    |
 |   63 | [Unique Paths II](<https://leetcode.com/problems/unique-paths-ii>)                                                                                           | Medium  |                  | [solution](<_63. Unique Paths II.md>)                                                | java        | May 21, 2026    |
 |   64 | [Minimum Path Sum](<https://leetcode.com/problems/minimum-path-sum>)                                                                                         | Medium  |                  | [solution](<_64. Minimum Path Sum.md>)                                               | java        | May 21, 2026    |
+|   67 | [Add Binary](<https://leetcode.com/problems/add-binary>)                                                                                                     | Medium  |                  | [solution](<_67. Add Binary.md>)                                                     | java        | May 21, 2026    |
 |   71 | [Simplify Path](<https://leetcode.com/problems/simplify-path>)                                                                                               | Medium  |                  | [solution](<_71. Simplify Path.md>)                                                  | java        | May 22, 2026    |
 |   72 | [Edit Distance](<https://leetcode.com/problems/edit-distance>)                                                                                               | Medium  | N150             | [solution](<_72. Edit Distance.md>)                                                  | java        | May 22, 2026    |
 |   73 | [Set Matrix Zeroes](<https://leetcode.com/problems/set-matrix-zeroes>)                                                                                       | Medium  | B75, N150        | [solution](<_73. Set Matrix Zeroes.md>)                                              | java        | May 23, 2026    |
@@ -179,3 +180,5 @@
 | 4075 | [Longest Resilient Subarray I](<https://leetcode.com/problems/longest-resilient-subarray-i>)                                                                 | Medium  |                  | [solution](<_4075. Longest Resilient Subarray I.md>)                                 | java        | Jun 26, 2026    |
 | 4080 | [Design Bus Seat Booking System](<https://leetcode.com/problems/design-bus-seat-booking-system>)                                                             | Medium  |                  | [solution](<_4080. Design Bus Seat Booking System.md>)                               | java        | Aug 25, 2026    |
 | 4107 | [Count Valid Suffix Sorts I](<https://leetcode.com/problems/count-valid-suffix-sorts-i>)                                                                     | Medium  |                  | [solution](<_4107. Count Valid Suffix Sorts I.md>)                                   | java        | Aug 04, 2026    |
+| 4135 | [Minimum Steps to Target Cell](<https://leetcode.com/problems/minimum-steps-to-target-cell>)                                                                 | Medium  |                  | [solution](<_4135. Minimum Steps to Target Cell.md>)                                 | java        | Jul 07, 2026    |
+| 4136 | [Minimum Operations to Make Array Palindromic](<https://leetcode.com/problems/minimum-operations-to-make-array-palindromic>)                                 | Medium  |                  | [solution](<_4136. Minimum Operations to Make Array Palindromic.md>)                 | java        | Jul 08, 2026    |

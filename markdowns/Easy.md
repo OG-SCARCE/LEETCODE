@@ -1,4 +1,4 @@
-# Easy Questions (137)
+# Easy Questions (136)
 
 *[Back to top](<../README.md>)*
 
@@ -18,7 +18,6 @@
 |   35 | [Search Insert Position](<https://leetcode.com/problems/search-insert-position>)                                                                 | Easy    |                  | [solution](<_35. Search Insert Position.md>)                                   | java        | May 16, 2026    |
 |   58 | [Length of Last Word](<https://leetcode.com/problems/length-of-last-word>)                                                                       | Easy    |                  | [solution](<_58. Length of Last Word.md>)                                      | java        | May 20, 2026    |
 |   66 | [Plus One](<https://leetcode.com/problems/plus-one>)                                                                                             | Easy    | N150             | [solution](<_66. Plus One.md>)                                                 | java        | May 21, 2026    |
-|   67 | [Add Binary](<https://leetcode.com/problems/add-binary>)                                                                                         | Easy    |                  | [solution](<_67. Add Binary.md>)                                               | java        | May 21, 2026    |
 |   69 | [Sqrt(x)](<https://leetcode.com/problems/sqrtx>)                                                                                                 | Easy    |                  | [solution](<_69. Sqrt(x).md>)                                                  | java        | May 22, 2026    |
 |   70 | [Climbing Stairs](<https://leetcode.com/problems/climbing-stairs>)                                                                               | Easy    | B75, N150        | [solution](<_70. Climbing Stairs.md>)                                          | java        | May 22, 2026    |
 |   83 | [Remove Duplicates from Sorted List](<https://leetcode.com/problems/remove-duplicates-from-sorted-list>)                                         | Easy    |                  | [solution](<_83. Remove Duplicates from Sorted List.md>)                       | java        | May 24, 2026    |
