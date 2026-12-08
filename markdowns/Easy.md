@@ -1,4 +1,4 @@
-# Easy Questions (136)
+# Easy Questions (137)
 
 *[Back to top](<../README.md>)*
 
@@ -110,6 +110,7 @@
 |  541 | [Reverse String II](<https://leetcode.com/problems/reverse-string-ii>)                                                                           | Easy    |                  | [solution](<_541. Reverse String II.md>)                                       | java        | Nov 28, 2026    |
 |  543 | [Diameter of Binary Tree](<https://leetcode.com/problems/diameter-of-binary-tree>)                                                               | Easy    | N150             | [solution](<_543. Diameter of Binary Tree.md>)                                 | java        | Dec 01, 2026    |
 |  551 | [Student Attendance Record I](<https://leetcode.com/problems/student-attendance-record-i>)                                                       | Easy    |                  | [solution](<_551. Student Attendance Record I.md>)                             | java        | Dec 05, 2026    |
+|  557 | [Reverse Words in a String III](<https://leetcode.com/problems/reverse-words-in-a-string-iii>)                                                   | Easy    |                  | [solution](<_557. Reverse Words in a String III.md>)                           | java        | Dec 07, 2026    |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                             | Easy    | Daily            | [solution](<_628. Maximum Product of Three Numbers.md>)                        | java        | Jul 26, 2026    |
 |  733 | [Flood Fill](<https://leetcode.com/problems/flood-fill>)                                                                                         | Easy    |                  | [solution](<_733. Flood Fill.md>)                                              | java        | Dec 01, 2026    |
 |  747 | [Largest Number At Least Twice of Others](<https://leetcode.com/problems/largest-number-at-least-twice-of-others>)                               | Easy    |                  | [solution](<_747. Largest Number At Least Twice of Others.md>)                 | java        | Sep 09, 2026    |

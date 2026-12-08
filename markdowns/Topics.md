@@ -5,12 +5,12 @@
 ------
 
 - [Array](<by_topic/Array.md>) (161 completed)
-- [String](<by_topic/String.md>) (84 completed)
+- [String](<by_topic/String.md>) (85 completed)
 - [Hash Table](<by_topic/Hash Table.md>) (68 completed)
 - [Math](<by_topic/Math.md>) (59 completed)
 - [Dynamic Programming](<by_topic/Dynamic Programming.md>) (49 completed)
 - [Tree](<by_topic/Tree.md>) (45 completed)
-- [Two Pointers](<by_topic/Two Pointers.md>) (42 completed)
+- [Two Pointers](<by_topic/Two Pointers.md>) (43 completed)
 - [Sorting](<by_topic/Sorting.md>) (41 completed)
 - [Depth-First Search](<by_topic/Depth-First Search.md>) (39 completed)
 - [Binary Tree](<by_topic/Binary Tree.md>) (37 completed)
