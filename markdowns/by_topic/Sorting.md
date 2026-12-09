@@ -1,4 +1,4 @@
-# [Sorting](<https://leetcode.com/tag/Sorting/>) (41 completed)
+# [Sorting](<https://leetcode.com/tag/Sorting/>) (42 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -28,6 +28,7 @@
 |  414 | [Third Maximum Number](<https://leetcode.com/problems/third-maximum-number>)                                                                                     | Easy    |           | [solution](<../_414. Third Maximum Number.md>)                                            | java        | Oct 23, 2026    |
 |  455 | [Assign Cookies](<https://leetcode.com/problems/assign-cookies>)                                                                                                 | Easy    |           | [solution](<../_455. Assign Cookies.md>)                                                  | java        | Oct 31, 2026    |
 |  506 | [Relative Ranks](<https://leetcode.com/problems/relative-ranks>)                                                                                                 | Easy    |           | [solution](<../_506. Relative Ranks.md>)                                                  | java        | Nov 19, 2026    |
+|  561 | [Array Partition](<https://leetcode.com/problems/array-partition>)                                                                                               | Easy    |           | [solution](<../_561. Array Partition.md>)                                                 | java        | Dec 08, 2026    |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                             | Easy    | Daily     | [solution](<../_628. Maximum Product of Three Numbers.md>)                                | java        | Jul 26, 2026    |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                                     | Medium  |           | [solution](<../_646. Maximum Length of Pair Chain.md>)                                    | java        | Sep 26, 2026    |
 |  747 | [Largest Number At Least Twice of Others](<https://leetcode.com/problems/largest-number-at-least-twice-of-others>)                                               | Easy    |           | [solution](<../_747. Largest Number At Least Twice of Others.md>)                         | java        | Sep 09, 2026    |

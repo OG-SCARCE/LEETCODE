@@ -1,4 +1,4 @@
-# [Array](<https://leetcode.com/tag/Array/>) (161 completed)
+# [Array](<https://leetcode.com/tag/Array/>) (163 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -90,6 +90,8 @@
 |  496 | [Next Greater Element I](<https://leetcode.com/problems/next-greater-element-i>)                                                                                 | Easy    |                  | [solution](<../_496. Next Greater Element I.md>)                                          | java        | Nov 12, 2026    |
 |  500 | [Keyboard Row](<https://leetcode.com/problems/keyboard-row>)                                                                                                     | Easy    |                  | [solution](<../_500. Keyboard Row.md>)                                                    | java        | Nov 13, 2026    |
 |  506 | [Relative Ranks](<https://leetcode.com/problems/relative-ranks>)                                                                                                 | Easy    |                  | [solution](<../_506. Relative Ranks.md>)                                                  | java        | Nov 19, 2026    |
+|  561 | [Array Partition](<https://leetcode.com/problems/array-partition>)                                                                                               | Easy    |                  | [solution](<../_561. Array Partition.md>)                                                 | java        | Dec 08, 2026    |
+|  605 | [Can Place Flowers](<https://leetcode.com/problems/can-place-flowers>)                                                                                           | Easy    |                  | [solution](<../_605. Can Place Flowers.md>)                                               | java        | Dec 09, 2026    |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                             | Easy    | Daily            | [solution](<../_628. Maximum Product of Three Numbers.md>)                                | java        | Jul 26, 2026    |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                                     | Medium  |                  | [solution](<../_646. Maximum Length of Pair Chain.md>)                                    | java        | Sep 26, 2026    |
 |  733 | [Flood Fill](<https://leetcode.com/problems/flood-fill>)                                                                                                         | Easy    |                  | [solution](<../_733. Flood Fill.md>)                                                      | java        | Dec 01, 2026    |
