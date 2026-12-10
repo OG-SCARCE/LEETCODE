@@ -1,4 +1,4 @@
-# [Hash Table](<https://leetcode.com/tag/Hash-Table/>) (68 completed)
+# [Hash Table](<https://leetcode.com/tag/Hash-Table/>) (69 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -43,6 +43,7 @@
 |  448 | [Find All Numbers Disappeared in an Array](<https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array>)                                         | Easy    |           | [solution](<../_448. Find All Numbers Disappeared in an Array.md>)                      | java        | Oct 30, 2026    |
 |  496 | [Next Greater Element I](<https://leetcode.com/problems/next-greater-element-i>)                                                                             | Easy    |           | [solution](<../_496. Next Greater Element I.md>)                                        | java        | Nov 12, 2026    |
 |  500 | [Keyboard Row](<https://leetcode.com/problems/keyboard-row>)                                                                                                 | Easy    |           | [solution](<../_500. Keyboard Row.md>)                                                  | java        | Nov 13, 2026    |
+|  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                             | Easy    |           | [solution](<../_599. Minimum Index Sum of Two Lists.md>)                                | java        | Dec 10, 2026    |
 |  740 | [Delete and Earn](<https://leetcode.com/problems/delete-and-earn>)                                                                                           | Medium  |           | [solution](<../_740. Delete and Earn.md>)                                               | java        | Sep 08, 2026    |
 | 1036 | [Escape a Large Maze](<https://leetcode.com/problems/escape-a-large-maze>)                                                                                   | Hard    |           | [solution](<../_1036. Escape a Large Maze.md>)                                          | java        | Dec 04, 2026    |
 | 1297 | [Maximum Number of Occurrences of a Substring](<https://leetcode.com/problems/maximum-number-of-occurrences-of-a-substring>)                                 | Medium  |           | [solution](<../_1297. Maximum Number of Occurrences of a Substring.md>)                 | java        | Jun 22, 2026    |

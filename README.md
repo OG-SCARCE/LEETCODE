@@ -1,4 +1,4 @@
-# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (429 solved)
+# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (430 solved)
 
 <!-- This readme was generated using [WikiLeet](<https://github.com/Zanger67/WikiLeet>) -->
 
@@ -263,6 +263,7 @@ This repo is a collection of my LeetCode solutions, primarily written in Python,
 |  557 | [Reverse Words in a String III](<https://leetcode.com/problems/reverse-words-in-a-string-iii>)                                                                   | Easy    |                  | [solution](<markdowns/_557. Reverse Words in a String III.md>)                                   | java        |
 |  561 | [Array Partition](<https://leetcode.com/problems/array-partition>)                                                                                               | Easy    |                  | [solution](<markdowns/_561. Array Partition.md>)                                                 | java        |
 |  583 | [Delete Operation for Two Strings](<https://leetcode.com/problems/delete-operation-for-two-strings>)                                                             | Medium  |                  | [solution](<markdowns/_583. Delete Operation for Two Strings.md>)                                | java        |
+|  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                                 | Easy    |                  | [solution](<markdowns/_599. Minimum Index Sum of Two Lists.md>)                                  | java        |
 |  605 | [Can Place Flowers](<https://leetcode.com/problems/can-place-flowers>)                                                                                           | Easy    |                  | [solution](<markdowns/_605. Can Place Flowers.md>)                                               | java        |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                             | Easy    | Daily            | [solution](<markdowns/_628. Maximum Product of Three Numbers.md>)                                | java        |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                                     | Medium  |                  | [solution](<markdowns/_646. Maximum Length of Pair Chain.md>)                                    | java        |

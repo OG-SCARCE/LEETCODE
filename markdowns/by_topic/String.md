@@ -1,4 +1,4 @@
-# [String](<https://leetcode.com/tag/String/>) (85 completed)
+# [String](<https://leetcode.com/tag/String/>) (86 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -64,6 +64,7 @@
 |  551 | [Student Attendance Record I](<https://leetcode.com/problems/student-attendance-record-i>)                                                                   | Easy    |                  | [solution](<../_551. Student Attendance Record I.md>)                                   | java        | Dec 05, 2026    |
 |  557 | [Reverse Words in a String III](<https://leetcode.com/problems/reverse-words-in-a-string-iii>)                                                               | Easy    |                  | [solution](<../_557. Reverse Words in a String III.md>)                                 | java        | Dec 07, 2026    |
 |  583 | [Delete Operation for Two Strings](<https://leetcode.com/problems/delete-operation-for-two-strings>)                                                         | Medium  |                  | [solution](<../_583. Delete Operation for Two Strings.md>)                              | java        | Sep 23, 2026    |
+|  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                             | Easy    |                  | [solution](<../_599. Minimum Index Sum of Two Lists.md>)                                | java        | Dec 10, 2026    |
 | 1078 | [Occurrences After Bigram](<https://leetcode.com/problems/occurrences-after-bigram>)                                                                         | Easy    |                  | [solution](<../_1078. Occurrences After Bigram.md>)                                     | java        | Oct 08, 2026    |
 | 1234 | [Replace the Substring for Balanced String](<https://leetcode.com/problems/replace-the-substring-for-balanced-string>)                                       | Medium  |                  | [solution](<../_1234. Replace the Substring for Balanced String.md>)                    | java        | Jul 05, 2026    |
 | 1256 | [Encode Number](<https://leetcode.com/problems/encode-number>)                                                                                               | Medium  |                  | [solution](<../_1256. Encode Number.md>)                                                | java        | Jul 12, 2026    |
