@@ -1,4 +1,4 @@
-# Easy Questions (140)
+# Easy Questions (141)
 
 *[Back to top](<../README.md>)*
 
@@ -115,6 +115,7 @@
 |  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                 | Easy    |                  | [solution](<_599. Minimum Index Sum of Two Lists.md>)                          | java        | Dec 10, 2026    |
 |  605 | [Can Place Flowers](<https://leetcode.com/problems/can-place-flowers>)                                                                           | Easy    |                  | [solution](<_605. Can Place Flowers.md>)                                       | java        | Dec 09, 2026    |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                             | Easy    | Daily            | [solution](<_628. Maximum Product of Three Numbers.md>)                        | java        | Jul 26, 2026    |
+|  728 | [Self Dividing Numbers](<https://leetcode.com/problems/self-dividing-numbers>)                                                                   | Easy    |                  | [solution](<_728. Self Dividing Numbers.md>)                                   | java        | Dec 11, 2026    |
 |  733 | [Flood Fill](<https://leetcode.com/problems/flood-fill>)                                                                                         | Easy    |                  | [solution](<_733. Flood Fill.md>)                                              | java        | Dec 01, 2026    |
 |  747 | [Largest Number At Least Twice of Others](<https://leetcode.com/problems/largest-number-at-least-twice-of-others>)                               | Easy    |                  | [solution](<_747. Largest Number At Least Twice of Others.md>)                 | java        | Sep 09, 2026    |
 |  812 | [Largest Triangle Area](<https://leetcode.com/problems/largest-triangle-area>)                                                                   | Easy    |                  | [solution](<_812. Largest Triangle Area.md>)                                   | java        | Aug 24, 2026    |

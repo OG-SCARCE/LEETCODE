@@ -1,4 +1,4 @@
-# [Math](<https://leetcode.com/tag/Math/>) (59 completed)
+# [Math](<https://leetcode.com/tag/Math/>) (60 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -46,6 +46,7 @@
 |  504 | [Base 7](<https://leetcode.com/problems/base-7>)                                                                                                             | Easy    |           | [solution](<../_504. Base 7.md>)                                                        | java        | Nov 18, 2026    |
 |  507 | [Perfect Number](<https://leetcode.com/problems/perfect-number>)                                                                                             | Easy    |           | [solution](<../_507. Perfect Number.md>)                                                | java        | Nov 20, 2026    |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                         | Easy    | Daily     | [solution](<../_628. Maximum Product of Three Numbers.md>)                              | java        | Jul 26, 2026    |
+|  728 | [Self Dividing Numbers](<https://leetcode.com/problems/self-dividing-numbers>)                                                                               | Easy    |           | [solution](<../_728. Self Dividing Numbers.md>)                                         | java        | Dec 11, 2026    |
 |  812 | [Largest Triangle Area](<https://leetcode.com/problems/largest-triangle-area>)                                                                               | Easy    |           | [solution](<../_812. Largest Triangle Area.md>)                                         | java        | Aug 24, 2026    |
 |  866 | [Prime Palindrome](<https://leetcode.com/problems/prime-palindrome>)                                                                                         | Medium  |           | [solution](<../_866. Prime Palindrome.md>)                                              | java        | Sep 14, 2026    |
 | 1025 | [Divisor Game](<https://leetcode.com/problems/divisor-game>)                                                                                                 | Easy    |           | [solution](<../_1025. Divisor Game.md>)                                                 | java        | Sep 09, 2026    |

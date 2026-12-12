@@ -1,4 +1,4 @@
-# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (430 solved)
+# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (431 solved)
 
 <!-- This readme was generated using [WikiLeet](<https://github.com/Zanger67/WikiLeet>) -->
 
@@ -267,6 +267,7 @@ This repo is a collection of my LeetCode solutions, primarily written in Python,
 |  605 | [Can Place Flowers](<https://leetcode.com/problems/can-place-flowers>)                                                                                           | Easy    |                  | [solution](<markdowns/_605. Can Place Flowers.md>)                                               | java        |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                             | Easy    | Daily            | [solution](<markdowns/_628. Maximum Product of Three Numbers.md>)                                | java        |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                                     | Medium  |                  | [solution](<markdowns/_646. Maximum Length of Pair Chain.md>)                                    | java        |
+|  728 | [Self Dividing Numbers](<https://leetcode.com/problems/self-dividing-numbers>)                                                                                   | Easy    |                  | [solution](<markdowns/_728. Self Dividing Numbers.md>)                                           | java        |
 |  733 | [Flood Fill](<https://leetcode.com/problems/flood-fill>)                                                                                                         | Easy    |                  | [solution](<markdowns/_733. Flood Fill.md>)                                                      | java        |
 |  740 | [Delete and Earn](<https://leetcode.com/problems/delete-and-earn>)                                                                                               | Medium  |                  | [solution](<markdowns/_740. Delete and Earn.md>)                                                 | java        |
 |  741 | [Cherry Pickup](<https://leetcode.com/problems/cherry-pickup>)                                                                                                   | Hard    |                  | [solution](<markdowns/_741. Cherry Pickup.md>)                                                   | java        |
