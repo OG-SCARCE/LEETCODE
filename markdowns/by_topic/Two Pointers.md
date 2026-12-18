@@ -1,4 +1,4 @@
-# [Two Pointers](<https://leetcode.com/tag/Two-Pointers/>) (43 completed)
+# [Two Pointers](<https://leetcode.com/tag/Two-Pointers/>) (44 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -43,6 +43,7 @@
 |  455 | [Assign Cookies](<https://leetcode.com/problems/assign-cookies>)                                                                                           | Easy    |           | [solution](<../_455. Assign Cookies.md>)                                               | java        | Oct 31, 2026    |
 |  541 | [Reverse String II](<https://leetcode.com/problems/reverse-string-ii>)                                                                                     | Easy    |           | [solution](<../_541. Reverse String II.md>)                                            | java        | Nov 28, 2026    |
 |  557 | [Reverse Words in a String III](<https://leetcode.com/problems/reverse-words-in-a-string-iii>)                                                             | Easy    |           | [solution](<../_557. Reverse Words in a String III.md>)                                | java        | Dec 07, 2026    |
+|  653 | [Two Sum IV - Input is a BST](<https://leetcode.com/problems/two-sum-iv-input-is-a-bst>)                                                                   | Easy    |           | [solution](<../_653. Two Sum IV - Input is a BST.md>)                                  | java        | Dec 18, 2026    |
 | 1574 | [Shortest Subarray to be Removed to Make Array Sorted](<https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted>)               | Medium  |           | [solution](<../_1574. Shortest Subarray to be Removed to Make Array Sorted.md>)        | java        | Jul 27, 2026    |
 | 1793 | [Maximum Score of a Good Subarray](<https://leetcode.com/problems/maximum-score-of-a-good-subarray>)                                                       | Hard    |           | [solution](<../_1793. Maximum Score of a Good Subarray.md>)                            | java        | May 13, 2026    |
 | 1961 | [Check If String Is a Prefix of Array](<https://leetcode.com/problems/check-if-string-is-a-prefix-of-array>)                                               | Easy    |           | [solution](<../_1961. Check If String Is a Prefix of Array.md>)                        | java        | Jun 21, 2026    |

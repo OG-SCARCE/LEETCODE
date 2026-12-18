@@ -1,4 +1,4 @@
-# Medium Questions (176)
+# Medium Questions (178)
 
 *[Back to top](<../README.md>)*
 
@@ -121,6 +121,8 @@
 |  583 | [Delete Operation for Two Strings](<https://leetcode.com/problems/delete-operation-for-two-strings>)                                                         | Medium  |                  | [solution](<_583. Delete Operation for Two Strings.md>)                              | java        | Sep 23, 2026    |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                                 | Medium  |                  | [solution](<_646. Maximum Length of Pair Chain.md>)                                  | java        | Sep 26, 2026    |
 |  740 | [Delete and Earn](<https://leetcode.com/problems/delete-and-earn>)                                                                                           | Medium  |                  | [solution](<_740. Delete and Earn.md>)                                               | java        | Sep 08, 2026    |
+|  742 | [Closest Leaf in a Binary Tree](<https://leetcode.com/problems/closest-leaf-in-a-binary-tree>)                                                               | Medium  | Weekly Premium   | [solution](<_742. Closest Leaf in a Binary Tree.md>)                                 | java        | Dec 14, 2026    |
+|  837 | [New 21 Game](<https://leetcode.com/problems/new-21-game>)                                                                                                   | Medium  |                  | [solution](<_837. New 21 Game.md>)                                                   | java        | Dec 12, 2026    |
 |  866 | [Prime Palindrome](<https://leetcode.com/problems/prime-palindrome>)                                                                                         | Medium  |                  | [solution](<_866. Prime Palindrome.md>)                                              | java        | Sep 14, 2026    |
 |  909 | [Snakes and Ladders](<https://leetcode.com/problems/snakes-and-ladders>)                                                                                     | Medium  |                  | [solution](<_909. Snakes and Ladders.md>)                                            | java        | Aug 03, 2026    |
 |  967 | [Numbers With Same Consecutive Differences](<https://leetcode.com/problems/numbers-with-same-consecutive-differences>)                                       | Medium  |                  | [solution](<_967. Numbers With Same Consecutive Differences.md>)                     | java        | Oct 13, 2026    |

@@ -1,4 +1,4 @@
-# [Math](<https://leetcode.com/tag/Math/>) (60 completed)
+# [Math](<https://leetcode.com/tag/Math/>) (61 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -48,6 +48,7 @@
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                         | Easy    | Daily     | [solution](<../_628. Maximum Product of Three Numbers.md>)                              | java        | Jul 26, 2026    |
 |  728 | [Self Dividing Numbers](<https://leetcode.com/problems/self-dividing-numbers>)                                                                               | Easy    |           | [solution](<../_728. Self Dividing Numbers.md>)                                         | java        | Dec 11, 2026    |
 |  812 | [Largest Triangle Area](<https://leetcode.com/problems/largest-triangle-area>)                                                                               | Easy    |           | [solution](<../_812. Largest Triangle Area.md>)                                         | java        | Aug 24, 2026    |
+|  837 | [New 21 Game](<https://leetcode.com/problems/new-21-game>)                                                                                                   | Medium  |           | [solution](<../_837. New 21 Game.md>)                                                   | java        | Dec 12, 2026    |
 |  866 | [Prime Palindrome](<https://leetcode.com/problems/prime-palindrome>)                                                                                         | Medium  |           | [solution](<../_866. Prime Palindrome.md>)                                              | java        | Sep 14, 2026    |
 | 1025 | [Divisor Game](<https://leetcode.com/problems/divisor-game>)                                                                                                 | Easy    |           | [solution](<../_1025. Divisor Game.md>)                                                 | java        | Sep 09, 2026    |
 | 1250 | [Check If It Is a Good Array](<https://leetcode.com/problems/check-if-it-is-a-good-array>)                                                                   | Hard    |           | [solution](<../_1250. Check If It Is a Good Array.md>)                                  | java        | Sep 15, 2026    |

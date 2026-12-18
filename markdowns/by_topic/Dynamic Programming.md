@@ -1,4 +1,4 @@
-# [Dynamic Programming](<https://leetcode.com/tag/Dynamic-Programming/>) (49 completed)
+# [Dynamic Programming](<https://leetcode.com/tag/Dynamic-Programming/>) (50 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -39,6 +39,7 @@
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                           | Medium  |             | [solution](<../_646. Maximum Length of Pair Chain.md>)                               | java        | Sep 26, 2026    |
 |  740 | [Delete and Earn](<https://leetcode.com/problems/delete-and-earn>)                                                                                     | Medium  |             | [solution](<../_740. Delete and Earn.md>)                                            | java        | Sep 08, 2026    |
 |  741 | [Cherry Pickup](<https://leetcode.com/problems/cherry-pickup>)                                                                                         | Hard    |             | [solution](<../_741. Cherry Pickup.md>)                                              | java        | Oct 13, 2026    |
+|  837 | [New 21 Game](<https://leetcode.com/problems/new-21-game>)                                                                                             | Medium  |             | [solution](<../_837. New 21 Game.md>)                                                | java        | Dec 12, 2026    |
 | 1025 | [Divisor Game](<https://leetcode.com/problems/divisor-game>)                                                                                           | Easy    |             | [solution](<../_1025. Divisor Game.md>)                                              | java        | Sep 09, 2026    |
 | 1105 | [Filling Bookcase Shelves](<https://leetcode.com/problems/filling-bookcase-shelves>)                                                                   | Medium  |             | [solution](<../_1105. Filling Bookcase Shelves.md>)                                  | java        | Sep 23, 2026    |
 | 1617 | [Count Subtrees With Max Distance Between Cities](<https://leetcode.com/problems/count-subtrees-with-max-distance-between-cities>)                     | Hard    |             | [solution](<../_1617. Count Subtrees With Max Distance Between Cities.md>)           | java        | Aug 10, 2026    |

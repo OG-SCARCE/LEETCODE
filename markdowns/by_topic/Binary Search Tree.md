@@ -1,4 +1,4 @@
-# [Binary Search Tree](<https://leetcode.com/tag/Binary-Search-Tree/>) (9 completed)
+# [Binary Search Tree](<https://leetcode.com/tag/Binary-Search-Tree/>) (10 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -15,3 +15,4 @@
 | 173 | [Binary Search Tree Iterator](<https://leetcode.com/problems/binary-search-tree-iterator>)                               | Medium  |           | [solution](<../_173. Binary Search Tree Iterator.md>)                | java        | Jun 14, 2026    |
 | 501 | [Find Mode in Binary Search Tree](<https://leetcode.com/problems/find-mode-in-binary-search-tree>)                       | Easy    |           | [solution](<../_501. Find Mode in Binary Search Tree.md>)            | java        | Nov 17, 2026    |
 | 530 | [Minimum Absolute Difference in BST](<https://leetcode.com/problems/minimum-absolute-difference-in-bst>)                 | Easy    |           | [solution](<../_530. Minimum Absolute Difference in BST.md>)         | java        | Nov 23, 2026    |
+| 653 | [Two Sum IV - Input is a BST](<https://leetcode.com/problems/two-sum-iv-input-is-a-bst>)                                 | Easy    |           | [solution](<../_653. Two Sum IV - Input is a BST.md>)                | java        | Dec 18, 2026    |
