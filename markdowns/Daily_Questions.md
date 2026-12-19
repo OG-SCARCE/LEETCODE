@@ -9,7 +9,7 @@ Dates are for the date I completed the question so due to the my time zone and h
 |-----:|-----:|-----:|-----:|-----:|-----:|----------------------------------------------------------:|
 |      |      |    1 |    2 |    3 |    4 | [5](<_3561. Resulting String After Adjacent Removals.md>) |
 | 6    | 7    |    8 |    9 |   10 |   11 | 12                                                        |
-| 13   | 14   |   15 |   16 |   17 |   18 | 19                                                        |
+| 13   | 14   |   15 |   16 |   17 |   18 | [19](<_1961. Check If String Is a Prefix of Array.md>)    |
 | 20   | 21   |   22 |   23 |   24 |   25 | 26                                                        |
 | 27   | 28   |   29 |   30 |   31 |      |                                                           |
 
@@ -17,6 +17,7 @@ Dates are for the date I completed the question so due to the my time zone and h
 
 |    # | Title                                                                                                                                                  | Level   | Cats             | Solution                                                                          | Languages   | Date Complete   |
 |-----:|:-------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:-----------------|:----------------------------------------------------------------------------------|:------------|:----------------|
+| 1961 | [Check If String Is a Prefix of Array](<https://leetcode.com/problems/check-if-string-is-a-prefix-of-array>)                                           | Easy    | Daily            | [solution](<_1961. Check If String Is a Prefix of Array.md>)                      | java        | Dec 19, 2026    |
 | 3561 | [Resulting String After Adjacent Removals](<https://leetcode.com/problems/resulting-string-after-adjacent-removals>)                                   | Medium  | Daily            | [solution](<_3561. Resulting String After Adjacent Removals.md>)                  | java        | Dec 05, 2026    |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](<https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful>) | Medium  | Daily            | [solution](<_2914. Minimum Number of Changes to Make Binary String Beautiful.md>) | java        | Nov 18, 2026    |
 |   22 | [Generate Parentheses](<https://leetcode.com/problems/generate-parentheses>)                                                                           | Medium  | Daily, N150      | [solution](<_22. Generate Parentheses.md>)                                        | java        | Oct 02, 2026    |
@@ -107,7 +108,7 @@ Dates are for the date I completed the question so due to the my time zone and h
 |-----:|-----:|-----:|-----:|-----:|-----:|----------------------------------------------------------:|
 |      |      |    1 |    2 |    3 |    4 | [5](<_3561. Resulting String After Adjacent Removals.md>) |
 | 6    | 7    |    8 |    9 |   10 |   11 | 12                                                        |
-| 13   | 14   |   15 |   16 |   17 |   18 | 19                                                        |
+| 13   | 14   |   15 |   16 |   17 |   18 | [19](<_1961. Check If String Is a Prefix of Array.md>)    |
 | 20   | 21   |   22 |   23 |   24 |   25 | 26                                                        |
 | 27   | 28   |   29 |   30 |   31 |      |                                                           |
 
