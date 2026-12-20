@@ -1,4 +1,4 @@
-# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (440 solved)
+# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (442 solved)
 
 <!-- This readme was generated using [WikiLeet](<https://github.com/Zanger67/WikiLeet>) -->
 
@@ -482,5 +482,7 @@ This repo is a collection of my LeetCode solutions, primarily written in Python,
 | 4491 | Question 4491                                                                                                                                                    | Unknown |                  | [solution](<markdowns/_4491. Question 4491.md>)                                                  | java        |
 | 4500 | Question 4500                                                                                                                                                    | Unknown |                  | [solution](<markdowns/_4500. Question 4500.md>)                                                  | java        |
 | 4502 | Question 4502                                                                                                                                                    | Unknown |                  | [solution](<markdowns/_4502. Question 4502.md>)                                                  | java        |
+| 4504 | Question 4504                                                                                                                                                    | Unknown |                  | [solution](<markdowns/_4504. Question 4504.md>)                                                  | java        |
+| 4510 | Question 4510                                                                                                                                                    | Unknown |                  | [solution](<markdowns/_4510. Question 4510.md>)                                                  | java        |
 
 <p align="right"><i>This README was generated using <a href="https://github.com/Zanger67/WikiLeet">WikiLeet</a></i></p>
