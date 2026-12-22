@@ -1,4 +1,4 @@
-# [Math](<https://leetcode.com/tag/Math/>) (61 completed)
+# [Math](<https://leetcode.com/tag/Math/>) (62 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -45,6 +45,7 @@
 |  492 | [Construct the Rectangle](<https://leetcode.com/problems/construct-the-rectangle>)                                                                           | Easy    |           | [solution](<../_492. Construct the Rectangle.md>)                                       | java        | Nov 10, 2026    |
 |  504 | [Base 7](<https://leetcode.com/problems/base-7>)                                                                                                             | Easy    |           | [solution](<../_504. Base 7.md>)                                                        | java        | Nov 18, 2026    |
 |  507 | [Perfect Number](<https://leetcode.com/problems/perfect-number>)                                                                                             | Easy    |           | [solution](<../_507. Perfect Number.md>)                                                | java        | Nov 20, 2026    |
+|  598 | [Range Addition II](<https://leetcode.com/problems/range-addition-ii>)                                                                                       | Easy    |           | [solution](<../_598. Range Addition II.md>)                                             | java        | Dec 21, 2026    |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                         | Easy    | Daily     | [solution](<../_628. Maximum Product of Three Numbers.md>)                              | java        | Jul 26, 2026    |
 |  728 | [Self Dividing Numbers](<https://leetcode.com/problems/self-dividing-numbers>)                                                                               | Easy    |           | [solution](<../_728. Self Dividing Numbers.md>)                                         | java        | Dec 11, 2026    |
 |  812 | [Largest Triangle Area](<https://leetcode.com/problems/largest-triangle-area>)                                                                               | Easy    |           | [solution](<../_812. Largest Triangle Area.md>)                                         | java        | Aug 24, 2026    |
