@@ -1,4 +1,4 @@
-# [Hash Table](<https://leetcode.com/tag/Hash-Table/>) (70 completed)
+# [Hash Table](<https://leetcode.com/tag/Hash-Table/>) (71 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -44,6 +44,7 @@
 |  496 | [Next Greater Element I](<https://leetcode.com/problems/next-greater-element-i>)                                                                             | Easy    |           | [solution](<../_496. Next Greater Element I.md>)                                        | java        | Nov 12, 2026    |
 |  500 | [Keyboard Row](<https://leetcode.com/problems/keyboard-row>)                                                                                                 | Easy    |           | [solution](<../_500. Keyboard Row.md>)                                                  | java        | Nov 13, 2026    |
 |  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                             | Easy    |           | [solution](<../_599. Minimum Index Sum of Two Lists.md>)                                | java        | Dec 10, 2026    |
+|  645 | [Set Mismatch](<https://leetcode.com/problems/set-mismatch>)                                                                                                 | Easy    |           | [solution](<../_645. Set Mismatch.md>)                                                  | java        | Dec 23, 2026    |
 |  653 | [Two Sum IV - Input is a BST](<https://leetcode.com/problems/two-sum-iv-input-is-a-bst>)                                                                     | Easy    |           | [solution](<../_653. Two Sum IV - Input is a BST.md>)                                   | java        | Dec 18, 2026    |
 |  740 | [Delete and Earn](<https://leetcode.com/problems/delete-and-earn>)                                                                                           | Medium  |           | [solution](<../_740. Delete and Earn.md>)                                               | java        | Sep 08, 2026    |
 | 1036 | [Escape a Large Maze](<https://leetcode.com/problems/escape-a-large-maze>)                                                                                   | Hard    |           | [solution](<../_1036. Escape a Large Maze.md>)                                          | java        | Dec 04, 2026    |

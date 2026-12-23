@@ -1,4 +1,4 @@
-# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (443 solved)
+# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (444 solved)
 
 <!-- This readme was generated using [WikiLeet](<https://github.com/Zanger67/WikiLeet>) -->
 
@@ -267,6 +267,7 @@ This repo is a collection of my LeetCode solutions, primarily written in Python,
 |  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                                 | Easy    |                  | [solution](<markdowns/_599. Minimum Index Sum of Two Lists.md>)                                  | java        |
 |  605 | [Can Place Flowers](<https://leetcode.com/problems/can-place-flowers>)                                                                                           | Easy    |                  | [solution](<markdowns/_605. Can Place Flowers.md>)                                               | java        |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                             | Easy    | Daily            | [solution](<markdowns/_628. Maximum Product of Three Numbers.md>)                                | java        |
+|  645 | [Set Mismatch](<https://leetcode.com/problems/set-mismatch>)                                                                                                     | Easy    |                  | [solution](<markdowns/_645. Set Mismatch.md>)                                                    | java        |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                                     | Medium  |                  | [solution](<markdowns/_646. Maximum Length of Pair Chain.md>)                                    | java        |
 |  653 | [Two Sum IV - Input is a BST](<https://leetcode.com/problems/two-sum-iv-input-is-a-bst>)                                                                         | Easy    |                  | [solution](<markdowns/_653. Two Sum IV - Input is a BST.md>)                                     | java        |
 |  674 | [Longest Continuous Increasing Subsequence](<https://leetcode.com/problems/longest-continuous-increasing-subsequence>)                                           | Easy    |                  | [solution](<markdowns/_674. Longest Continuous Increasing Subsequence.md>)                       | java        |

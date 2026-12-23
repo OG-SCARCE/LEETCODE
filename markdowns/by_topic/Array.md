@@ -1,4 +1,4 @@
-# [Array](<https://leetcode.com/tag/Array/>) (166 completed)
+# [Array](<https://leetcode.com/tag/Array/>) (167 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -95,6 +95,7 @@
 |  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                                 | Easy    |                  | [solution](<../_599. Minimum Index Sum of Two Lists.md>)                                  | java        | Dec 10, 2026    |
 |  605 | [Can Place Flowers](<https://leetcode.com/problems/can-place-flowers>)                                                                                           | Easy    |                  | [solution](<../_605. Can Place Flowers.md>)                                               | java        | Dec 09, 2026    |
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                                             | Easy    | Daily            | [solution](<../_628. Maximum Product of Three Numbers.md>)                                | java        | Jul 26, 2026    |
+|  645 | [Set Mismatch](<https://leetcode.com/problems/set-mismatch>)                                                                                                     | Easy    |                  | [solution](<../_645. Set Mismatch.md>)                                                    | java        | Dec 23, 2026    |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                                     | Medium  |                  | [solution](<../_646. Maximum Length of Pair Chain.md>)                                    | java        | Sep 26, 2026    |
 |  674 | [Longest Continuous Increasing Subsequence](<https://leetcode.com/problems/longest-continuous-increasing-subsequence>)                                           | Easy    |                  | [solution](<../_674. Longest Continuous Increasing Subsequence.md>)                       | java        | Dec 15, 2026    |
 |  733 | [Flood Fill](<https://leetcode.com/problems/flood-fill>)                                                                                                         | Easy    |                  | [solution](<../_733. Flood Fill.md>)                                                      | java        | Dec 01, 2026    |

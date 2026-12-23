@@ -1,4 +1,4 @@
-# [Bit Manipulation](<https://leetcode.com/tag/Bit-Manipulation/>) (30 completed)
+# [Bit Manipulation](<https://leetcode.com/tag/Bit-Manipulation/>) (31 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -26,6 +26,7 @@
 |  405 | [Convert a Number to Hexadecimal](<https://leetcode.com/problems/convert-a-number-to-hexadecimal>)                                 | Easy    |           | [solution](<../_405. Convert a Number to Hexadecimal.md>)                  | java        | Oct 19, 2026    |
 |  461 | [Hamming Distance](<https://leetcode.com/problems/hamming-distance>)                                                               | Easy    |           | [solution](<../_461. Hamming Distance.md>)                                 | java        | Nov 04, 2026    |
 |  476 | [Number Complement](<https://leetcode.com/problems/number-complement>)                                                             | Easy    |           | [solution](<../_476. Number Complement.md>)                                | java        | Nov 06, 2026    |
+|  645 | [Set Mismatch](<https://leetcode.com/problems/set-mismatch>)                                                                       | Easy    |           | [solution](<../_645. Set Mismatch.md>)                                     | java        | Dec 23, 2026    |
 | 1256 | [Encode Number](<https://leetcode.com/problems/encode-number>)                                                                     | Medium  |           | [solution](<../_1256. Encode Number.md>)                                   | java        | Jul 12, 2026    |
 | 1386 | [Cinema Seat Allocation](<https://leetcode.com/problems/cinema-seat-allocation>)                                                   | Medium  | Daily     | [solution](<../_1386. Cinema Seat Allocation.md>)                          | java        | Jul 20, 2026    |
 | 1617 | [Count Subtrees With Max Distance Between Cities](<https://leetcode.com/problems/count-subtrees-with-max-distance-between-cities>) | Hard    |           | [solution](<../_1617. Count Subtrees With Max Distance Between Cities.md>) | java        | Aug 10, 2026    |

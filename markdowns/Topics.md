@@ -4,17 +4,17 @@
 
 ------
 
-- [Array](<by_topic/Array.md>) (166 completed)
+- [Array](<by_topic/Array.md>) (167 completed)
 - [String](<by_topic/String.md>) (86 completed)
-- [Hash Table](<by_topic/Hash Table.md>) (70 completed)
+- [Hash Table](<by_topic/Hash Table.md>) (71 completed)
 - [Math](<by_topic/Math.md>) (62 completed)
 - [Dynamic Programming](<by_topic/Dynamic Programming.md>) (50 completed)
 - [Tree](<by_topic/Tree.md>) (47 completed)
 - [Two Pointers](<by_topic/Two Pointers.md>) (44 completed)
-- [Sorting](<by_topic/Sorting.md>) (42 completed)
+- [Sorting](<by_topic/Sorting.md>) (43 completed)
 - [Depth-First Search](<by_topic/Depth-First Search.md>) (41 completed)
 - [Binary Tree](<by_topic/Binary Tree.md>) (39 completed)
-- [Bit Manipulation](<by_topic/Bit Manipulation.md>) (30 completed)
+- [Bit Manipulation](<by_topic/Bit Manipulation.md>) (31 completed)
 - [Binary Search](<by_topic/Binary Search.md>) (29 completed)
 - [Breadth-First Search](<by_topic/Breadth-First Search.md>) (28 completed)
 - [Linked List](<by_topic/Linked List.md>) (24 completed)
