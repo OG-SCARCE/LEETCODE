@@ -1,4 +1,4 @@
-# Easy Questions (145)
+# Easy Questions (146)
 
 *[Back to top](<../README.md>)*
 
@@ -112,6 +112,7 @@
 |  551 | [Student Attendance Record I](<https://leetcode.com/problems/student-attendance-record-i>)                                                       | Easy    |                  | [solution](<_551. Student Attendance Record I.md>)                             | java        | Dec 05, 2026    |
 |  557 | [Reverse Words in a String III](<https://leetcode.com/problems/reverse-words-in-a-string-iii>)                                                   | Easy    |                  | [solution](<_557. Reverse Words in a String III.md>)                           | java        | Dec 07, 2026    |
 |  561 | [Array Partition](<https://leetcode.com/problems/array-partition>)                                                                               | Easy    |                  | [solution](<_561. Array Partition.md>)                                         | java        | Dec 08, 2026    |
+|  575 | [Distribute Candies](<https://leetcode.com/problems/distribute-candies>)                                                                         | Easy    |                  | [solution](<_575. Distribute Candies.md>)                                      | java        | Dec 24, 2026    |
 |  598 | [Range Addition II](<https://leetcode.com/problems/range-addition-ii>)                                                                           | Easy    |                  | [solution](<_598. Range Addition II.md>)                                       | java        | Dec 21, 2026    |
 |  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                 | Easy    |                  | [solution](<_599. Minimum Index Sum of Two Lists.md>)                          | java        | Dec 10, 2026    |
 |  605 | [Can Place Flowers](<https://leetcode.com/problems/can-place-flowers>)                                                                           | Easy    |                  | [solution](<_605. Can Place Flowers.md>)                                       | java        | Dec 09, 2026    |

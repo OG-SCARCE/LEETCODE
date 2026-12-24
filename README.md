@@ -1,4 +1,4 @@
-# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (444 solved)
+# **[LeetCode Records](https://leetcode.com/u/OG-SCARCE/)** (445 solved)
 
 <!-- This readme was generated using [WikiLeet](<https://github.com/Zanger67/WikiLeet>) -->
 
@@ -262,6 +262,7 @@ This repo is a collection of my LeetCode solutions, primarily written in Python,
 |  551 | [Student Attendance Record I](<https://leetcode.com/problems/student-attendance-record-i>)                                                                       | Easy    |                  | [solution](<markdowns/_551. Student Attendance Record I.md>)                                     | java        |
 |  557 | [Reverse Words in a String III](<https://leetcode.com/problems/reverse-words-in-a-string-iii>)                                                                   | Easy    |                  | [solution](<markdowns/_557. Reverse Words in a String III.md>)                                   | java        |
 |  561 | [Array Partition](<https://leetcode.com/problems/array-partition>)                                                                                               | Easy    |                  | [solution](<markdowns/_561. Array Partition.md>)                                                 | java        |
+|  575 | [Distribute Candies](<https://leetcode.com/problems/distribute-candies>)                                                                                         | Easy    |                  | [solution](<markdowns/_575. Distribute Candies.md>)                                              | java        |
 |  583 | [Delete Operation for Two Strings](<https://leetcode.com/problems/delete-operation-for-two-strings>)                                                             | Medium  |                  | [solution](<markdowns/_583. Delete Operation for Two Strings.md>)                                | java        |
 |  598 | [Range Addition II](<https://leetcode.com/problems/range-addition-ii>)                                                                                           | Easy    |                  | [solution](<markdowns/_598. Range Addition II.md>)                                               | java        |
 |  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                                 | Easy    |                  | [solution](<markdowns/_599. Minimum Index Sum of Two Lists.md>)                                  | java        |

@@ -1,4 +1,4 @@
-# [Hash Table](<https://leetcode.com/tag/Hash-Table/>) (71 completed)
+# [Hash Table](<https://leetcode.com/tag/Hash-Table/>) (72 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -43,6 +43,7 @@
 |  448 | [Find All Numbers Disappeared in an Array](<https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array>)                                         | Easy    |           | [solution](<../_448. Find All Numbers Disappeared in an Array.md>)                      | java        | Oct 30, 2026    |
 |  496 | [Next Greater Element I](<https://leetcode.com/problems/next-greater-element-i>)                                                                             | Easy    |           | [solution](<../_496. Next Greater Element I.md>)                                        | java        | Nov 12, 2026    |
 |  500 | [Keyboard Row](<https://leetcode.com/problems/keyboard-row>)                                                                                                 | Easy    |           | [solution](<../_500. Keyboard Row.md>)                                                  | java        | Nov 13, 2026    |
+|  575 | [Distribute Candies](<https://leetcode.com/problems/distribute-candies>)                                                                                     | Easy    |           | [solution](<../_575. Distribute Candies.md>)                                            | java        | Dec 24, 2026    |
 |  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                             | Easy    |           | [solution](<../_599. Minimum Index Sum of Two Lists.md>)                                | java        | Dec 10, 2026    |
 |  645 | [Set Mismatch](<https://leetcode.com/problems/set-mismatch>)                                                                                                 | Easy    |           | [solution](<../_645. Set Mismatch.md>)                                                  | java        | Dec 23, 2026    |
 |  653 | [Two Sum IV - Input is a BST](<https://leetcode.com/problems/two-sum-iv-input-is-a-bst>)                                                                     | Easy    |           | [solution](<../_653. Two Sum IV - Input is a BST.md>)                                   | java        | Dec 18, 2026    |
