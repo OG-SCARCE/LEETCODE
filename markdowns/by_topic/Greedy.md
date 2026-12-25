@@ -1,4 +1,4 @@
-# [Greedy](<https://leetcode.com/tag/Greedy/>) (21 completed)
+# [Greedy](<https://leetcode.com/tag/Greedy/>) (22 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -17,6 +17,7 @@
 |  561 | [Array Partition](<https://leetcode.com/problems/array-partition>)                                                                                     | Easy    |           | [solution](<../_561. Array Partition.md>)                                            | java        | Dec 08, 2026    |
 |  605 | [Can Place Flowers](<https://leetcode.com/problems/can-place-flowers>)                                                                                 | Easy    |           | [solution](<../_605. Can Place Flowers.md>)                                          | java        | Dec 09, 2026    |
 |  646 | [Maximum Length of Pair Chain](<https://leetcode.com/problems/maximum-length-of-pair-chain>)                                                           | Medium  |           | [solution](<../_646. Maximum Length of Pair Chain.md>)                               | java        | Sep 26, 2026    |
+|  680 | [Valid Palindrome II](<https://leetcode.com/problems/valid-palindrome-ii>)                                                                             | Easy    |           | [solution](<../_680. Valid Palindrome II.md>)                                        | java        | Dec 25, 2026    |
 | 1013 | [Partition Array Into Three Parts With Equal Sum](<https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum>)                     | Easy    |           | [solution](<../_1013. Partition Array Into Three Parts With Equal Sum.md>)           | java        | Aug 12, 2026    |
 | 1386 | [Cinema Seat Allocation](<https://leetcode.com/problems/cinema-seat-allocation>)                                                                       | Medium  | Daily     | [solution](<../_1386. Cinema Seat Allocation.md>)                                    | java        | Jul 20, 2026    |
 | 1833 | [Maximum Ice Cream Bars](<https://leetcode.com/problems/maximum-ice-cream-bars>)                                                                       | Medium  | Daily     | [solution](<../_1833. Maximum Ice Cream Bars.md>)                                    | java        | Jun 19, 2026    |
