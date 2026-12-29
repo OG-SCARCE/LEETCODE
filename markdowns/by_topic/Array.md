@@ -1,4 +1,4 @@
-# [Array](<https://leetcode.com/tag/Array/>) (168 completed)
+# [Array](<https://leetcode.com/tag/Array/>) (169 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -104,6 +104,7 @@
 |  741 | [Cherry Pickup](<https://leetcode.com/problems/cherry-pickup>)                                                                                                   | Hard    |                  | [solution](<../_741. Cherry Pickup.md>)                                                   | java        | Oct 13, 2026    |
 |  747 | [Largest Number At Least Twice of Others](<https://leetcode.com/problems/largest-number-at-least-twice-of-others>)                                               | Easy    |                  | [solution](<../_747. Largest Number At Least Twice of Others.md>)                         | java        | Sep 09, 2026    |
 |  812 | [Largest Triangle Area](<https://leetcode.com/problems/largest-triangle-area>)                                                                                   | Easy    |                  | [solution](<../_812. Largest Triangle Area.md>)                                           | java        | Aug 24, 2026    |
+|  851 | [Loud and Rich](<https://leetcode.com/problems/loud-and-rich>)                                                                                                   | Medium  |                  | [solution](<../_851. Loud and Rich.md>)                                                   | java        | Dec 29, 2026    |
 |  909 | [Snakes and Ladders](<https://leetcode.com/problems/snakes-and-ladders>)                                                                                         | Medium  |                  | [solution](<../_909. Snakes and Ladders.md>)                                              | java        | Aug 03, 2026    |
 | 1013 | [Partition Array Into Three Parts With Equal Sum](<https://leetcode.com/problems/partition-array-into-three-parts-with-equal-sum>)                               | Easy    |                  | [solution](<../_1013. Partition Array Into Three Parts With Equal Sum.md>)                | java        | Aug 12, 2026    |
 | 1036 | [Escape a Large Maze](<https://leetcode.com/problems/escape-a-large-maze>)                                                                                       | Hard    |                  | [solution](<../_1036. Escape a Large Maze.md>)                                            | java        | Dec 04, 2026    |

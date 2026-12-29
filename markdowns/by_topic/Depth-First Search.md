@@ -1,4 +1,4 @@
-# [Depth-First Search](<https://leetcode.com/tag/Depth-First-Search/>) (41 completed)
+# [Depth-First Search](<https://leetcode.com/tag/Depth-First-Search/>) (42 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -37,6 +37,7 @@
 |  653 | [Two Sum IV - Input is a BST](<https://leetcode.com/problems/two-sum-iv-input-is-a-bst>)                                                         | Easy    |                | [solution](<../_653. Two Sum IV - Input is a BST.md>)                             | java        | Dec 18, 2026    |
 |  733 | [Flood Fill](<https://leetcode.com/problems/flood-fill>)                                                                                         | Easy    |                | [solution](<../_733. Flood Fill.md>)                                              | java        | Dec 01, 2026    |
 |  742 | [Closest Leaf in a Binary Tree](<https://leetcode.com/problems/closest-leaf-in-a-binary-tree>)                                                   | Medium  | Weekly Premium | [solution](<../_742. Closest Leaf in a Binary Tree.md>)                           | java        | Dec 14, 2026    |
+|  851 | [Loud and Rich](<https://leetcode.com/problems/loud-and-rich>)                                                                                   | Medium  |                | [solution](<../_851. Loud and Rich.md>)                                           | java        | Dec 29, 2026    |
 | 1022 | [Sum of Root To Leaf Binary Numbers](<https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers>)                                         | Easy    |                | [solution](<../_1022. Sum of Root To Leaf Binary Numbers.md>)                     | java        | Sep 22, 2026    |
 | 1036 | [Escape a Large Maze](<https://leetcode.com/problems/escape-a-large-maze>)                                                                       | Hard    |                | [solution](<../_1036. Escape a Large Maze.md>)                                    | java        | Dec 04, 2026    |
 | 1466 | [Reorder Routes to Make All Paths Lead to the City Zero](<https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero>) | Medium  |                | [solution](<../_1466. Reorder Routes to Make All Paths Lead to the City Zero.md>) | java        | May 24, 2026    |
