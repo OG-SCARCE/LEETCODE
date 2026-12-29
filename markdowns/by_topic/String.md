@@ -1,4 +1,4 @@
-# [String](<https://leetcode.com/tag/String/>) (87 completed)
+# [String](<https://leetcode.com/tag/String/>) (88 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -65,6 +65,7 @@
 |  557 | [Reverse Words in a String III](<https://leetcode.com/problems/reverse-words-in-a-string-iii>)                                                               | Easy    |                  | [solution](<../_557. Reverse Words in a String III.md>)                                 | java        | Dec 07, 2026    |
 |  583 | [Delete Operation for Two Strings](<https://leetcode.com/problems/delete-operation-for-two-strings>)                                                         | Medium  |                  | [solution](<../_583. Delete Operation for Two Strings.md>)                              | java        | Sep 23, 2026    |
 |  599 | [Minimum Index Sum of Two Lists](<https://leetcode.com/problems/minimum-index-sum-of-two-lists>)                                                             | Easy    |                  | [solution](<../_599. Minimum Index Sum of Two Lists.md>)                                | java        | Dec 10, 2026    |
+|  657 | [Robot Return to Origin](<https://leetcode.com/problems/robot-return-to-origin>)                                                                             | Easy    |                  | [solution](<../_657. Robot Return to Origin.md>)                                        | java        | Dec 28, 2026    |
 |  680 | [Valid Palindrome II](<https://leetcode.com/problems/valid-palindrome-ii>)                                                                                   | Easy    |                  | [solution](<../_680. Valid Palindrome II.md>)                                           | java        | Dec 25, 2026    |
 | 1078 | [Occurrences After Bigram](<https://leetcode.com/problems/occurrences-after-bigram>)                                                                         | Easy    |                  | [solution](<../_1078. Occurrences After Bigram.md>)                                     | java        | Oct 08, 2026    |
 | 1234 | [Replace the Substring for Balanced String](<https://leetcode.com/problems/replace-the-substring-for-balanced-string>)                                       | Medium  |                  | [solution](<../_1234. Replace the Substring for Balanced String.md>)                    | java        | Jul 05, 2026    |

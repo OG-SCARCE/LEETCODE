@@ -5,18 +5,19 @@
 Dates are for the date I completed the question so due to the my time zone and how it lines up with UTC, it may be off by a day.
 
 ### December 2026
-| Su   | Mo   |   Tu |   We |   Th |   Fr | Sa                                                        |
-|-----:|-----:|-----:|-----:|-----:|-----:|----------------------------------------------------------:|
-|      |      |    1 |    2 |    3 |    4 | [5](<_3561. Resulting String After Adjacent Removals.md>) |
-| 6    | 7    |    8 |    9 |   10 |   11 | 12                                                        |
-| 13   | 14   |   15 |   16 |   17 |   18 | [19](<_1961. Check If String Is a Prefix of Array.md>)    |
-| 20   | 21   |   22 |   23 |   24 |   25 | [26](<_3842. Toggle Light Bulbs.md>)                      |
-| 27   | 28   |   29 |   30 |   31 |      |                                                           |
+| Su   | Mo                                                    |   Tu |   We |   Th |   Fr | Sa                                                        |
+|-----:|------------------------------------------------------:|-----:|-----:|-----:|-----:|----------------------------------------------------------:|
+|      |                                                       |    1 |    2 |    3 |    4 | [5](<_3561. Resulting String After Adjacent Removals.md>) |
+| 6    | 7                                                     |    8 |    9 |   10 |   11 | 12                                                        |
+| 13   | 14                                                    |   15 |   16 |   17 |   18 | [19](<_1961. Check If String Is a Prefix of Array.md>)    |
+| 20   | 21                                                    |   22 |   23 |   24 |   25 | [26](<_3842. Toggle Light Bulbs.md>)                      |
+| 27   | [28](<_3964. Minimum Lights to Illuminate a Road.md>) |   29 |   30 |   31 |      |                                                           |
 
 
 
 |    # | Title                                                                                                                                                  | Level   | Cats             | Solution                                                                          | Languages   | Date Complete   |
 |-----:|:-------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:-----------------|:----------------------------------------------------------------------------------|:------------|:----------------|
+| 3964 | [Minimum Lights to Illuminate a Road](<https://leetcode.com/problems/minimum-lights-to-illuminate-a-road>)                                             | Medium  | Daily            | [solution](<_3964. Minimum Lights to Illuminate a Road.md>)                       | java        | Dec 28, 2026    |
 | 3842 | [Toggle Light Bulbs](<https://leetcode.com/problems/toggle-light-bulbs>)                                                                               | Easy    | Daily            | [solution](<_3842. Toggle Light Bulbs.md>)                                        | java        | Dec 26, 2026    |
 | 1961 | [Check If String Is a Prefix of Array](<https://leetcode.com/problems/check-if-string-is-a-prefix-of-array>)                                           | Easy    | Daily            | [solution](<_1961. Check If String Is a Prefix of Array.md>)                      | java        | Dec 19, 2026    |
 | 3561 | [Resulting String After Adjacent Removals](<https://leetcode.com/problems/resulting-string-after-adjacent-removals>)                                   | Medium  | Daily            | [solution](<_3561. Resulting String After Adjacent Removals.md>)                  | java        | Dec 05, 2026    |
@@ -105,11 +106,11 @@ Dates are for the date I completed the question so due to the my time zone and h
 
 
 ### December 2026
-| Su   | Mo   |   Tu |   We |   Th |   Fr | Sa                                                        |
-|-----:|-----:|-----:|-----:|-----:|-----:|----------------------------------------------------------:|
-|      |      |    1 |    2 |    3 |    4 | [5](<_3561. Resulting String After Adjacent Removals.md>) |
-| 6    | 7    |    8 |    9 |   10 |   11 | 12                                                        |
-| 13   | 14   |   15 |   16 |   17 |   18 | [19](<_1961. Check If String Is a Prefix of Array.md>)    |
-| 20   | 21   |   22 |   23 |   24 |   25 | [26](<_3842. Toggle Light Bulbs.md>)                      |
-| 27   | 28   |   29 |   30 |   31 |      |                                                           |
+| Su   | Mo                                                    |   Tu |   We |   Th |   Fr | Sa                                                        |
+|-----:|------------------------------------------------------:|-----:|-----:|-----:|-----:|----------------------------------------------------------:|
+|      |                                                       |    1 |    2 |    3 |    4 | [5](<_3561. Resulting String After Adjacent Removals.md>) |
+| 6    | 7                                                     |    8 |    9 |   10 |   11 | 12                                                        |
+| 13   | 14                                                    |   15 |   16 |   17 |   18 | [19](<_1961. Check If String Is a Prefix of Array.md>)    |
+| 20   | 21                                                    |   22 |   23 |   24 |   25 | [26](<_3842. Toggle Light Bulbs.md>)                      |
+| 27   | [28](<_3964. Minimum Lights to Illuminate a Road.md>) |   29 |   30 |   31 |      |                                                           |
 

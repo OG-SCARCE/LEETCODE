@@ -5,7 +5,7 @@
 ------
 
 - [Array](<by_topic/Array.md>) (168 completed)
-- [String](<by_topic/String.md>) (87 completed)
+- [String](<by_topic/String.md>) (88 completed)
 - [Hash Table](<by_topic/Hash Table.md>) (72 completed)
 - [Math](<by_topic/Math.md>) (62 completed)
 - [Dynamic Programming](<by_topic/Dynamic Programming.md>) (50 completed)
@@ -22,7 +22,7 @@
 - [Matrix](<by_topic/Matrix.md>) (22 completed)
 - [Backtracking](<by_topic/Backtracking.md>) (21 completed)
 - [Stack](<by_topic/Stack.md>) (18 completed)
-- [Simulation](<by_topic/Simulation.md>) (15 completed)
+- [Simulation](<by_topic/Simulation.md>) (16 completed)
 - [Sliding Window](<by_topic/Sliding Window.md>) (14 completed)
 - [Counting](<by_topic/Counting.md>) (14 completed)
 - [Recursion](<by_topic/Recursion.md>) (12 completed)

@@ -1,4 +1,4 @@
-# Easy Questions (147)
+# Easy Questions (148)
 
 *[Back to top](<../README.md>)*
 
@@ -119,6 +119,7 @@
 |  628 | [Maximum Product of Three Numbers](<https://leetcode.com/problems/maximum-product-of-three-numbers>)                                             | Easy    | Daily            | [solution](<_628. Maximum Product of Three Numbers.md>)                        | java        | Jul 26, 2026    |
 |  645 | [Set Mismatch](<https://leetcode.com/problems/set-mismatch>)                                                                                     | Easy    |                  | [solution](<_645. Set Mismatch.md>)                                            | java        | Dec 23, 2026    |
 |  653 | [Two Sum IV - Input is a BST](<https://leetcode.com/problems/two-sum-iv-input-is-a-bst>)                                                         | Easy    |                  | [solution](<_653. Two Sum IV - Input is a BST.md>)                             | java        | Dec 18, 2026    |
+|  657 | [Robot Return to Origin](<https://leetcode.com/problems/robot-return-to-origin>)                                                                 | Easy    |                  | [solution](<_657. Robot Return to Origin.md>)                                  | java        | Dec 28, 2026    |
 |  674 | [Longest Continuous Increasing Subsequence](<https://leetcode.com/problems/longest-continuous-increasing-subsequence>)                           | Easy    |                  | [solution](<_674. Longest Continuous Increasing Subsequence.md>)               | java        | Dec 15, 2026    |
 |  680 | [Valid Palindrome II](<https://leetcode.com/problems/valid-palindrome-ii>)                                                                       | Easy    |                  | [solution](<_680. Valid Palindrome II.md>)                                     | java        | Dec 25, 2026    |
 |  728 | [Self Dividing Numbers](<https://leetcode.com/problems/self-dividing-numbers>)                                                                   | Easy    |                  | [solution](<_728. Self Dividing Numbers.md>)                                   | java        | Dec 11, 2026    |
