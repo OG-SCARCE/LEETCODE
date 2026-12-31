@@ -1,4 +1,4 @@
-# [Array](<https://leetcode.com/tag/Array/>) (169 completed)
+# [Array](<https://leetcode.com/tag/Array/>) (170 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -121,6 +121,7 @@
 | 1793 | [Maximum Score of a Good Subarray](<https://leetcode.com/problems/maximum-score-of-a-good-subarray>)                                                             | Hard    |                  | [solution](<../_1793. Maximum Score of a Good Subarray.md>)                               | java        | May 13, 2026    |
 | 1833 | [Maximum Ice Cream Bars](<https://leetcode.com/problems/maximum-ice-cream-bars>)                                                                                 | Medium  | Daily            | [solution](<../_1833. Maximum Ice Cream Bars.md>)                                         | java        | Jun 19, 2026    |
 | 1878 | [Get Biggest Three Rhombus Sums in a Grid](<https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid>)                                             | Medium  |                  | [solution](<../_1878. Get Biggest Three Rhombus Sums in a Grid.md>)                       | java        | May 23, 2026    |
+| 1916 | [Count Ways to Build Rooms in an Ant Colony](<https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony>)                                         | Hard    |                  | [solution](<../_1916. Count Ways to Build Rooms in an Ant Colony.md>)                     | java        | Dec 31, 2026    |
 | 1956 | [Minimum Time For K Virus Variants to Spread](<https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread>)                                       | Hard    |                  | [solution](<../_1956. Minimum Time For K Virus Variants to Spread.md>)                    | java        | Jun 28, 2026    |
 | 1961 | [Check If String Is a Prefix of Array](<https://leetcode.com/problems/check-if-string-is-a-prefix-of-array>)                                                     | Easy    | Daily            | [solution](<../_1961. Check If String Is a Prefix of Array.md>)                           | java        | Jun 21, 2026    |
 | 1968 | [Array With Elements Not Equal to Average of Neighbors](<https://leetcode.com/problems/array-with-elements-not-equal-to-average-of-neighbors>)                   | Medium  |                  | [solution](<../_1968. Array With Elements Not Equal to Average of Neighbors.md>)          | java        | Jun 20, 2026    |

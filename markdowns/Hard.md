@@ -1,4 +1,4 @@
-# Hard Questions (37)
+# Hard Questions (38)
 
 *[Back to top](<../README.md>)*
 
@@ -16,6 +16,7 @@
 | 1250 | [Check If It Is a Good Array](<https://leetcode.com/problems/check-if-it-is-a-good-array>)                                                                       | Hard    |        | [solution](<_1250. Check If It Is a Good Array.md>)                                    | java        | Sep 15, 2026    |
 | 1617 | [Count Subtrees With Max Distance Between Cities](<https://leetcode.com/problems/count-subtrees-with-max-distance-between-cities>)                               | Hard    |        | [solution](<_1617. Count Subtrees With Max Distance Between Cities.md>)                | java        | Aug 10, 2026    |
 | 1793 | [Maximum Score of a Good Subarray](<https://leetcode.com/problems/maximum-score-of-a-good-subarray>)                                                             | Hard    |        | [solution](<_1793. Maximum Score of a Good Subarray.md>)                               | java        | May 13, 2026    |
+| 1916 | [Count Ways to Build Rooms in an Ant Colony](<https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony>)                                         | Hard    |        | [solution](<_1916. Count Ways to Build Rooms in an Ant Colony.md>)                     | java        | Dec 31, 2026    |
 | 1956 | [Minimum Time For K Virus Variants to Spread](<https://leetcode.com/problems/minimum-time-for-k-virus-variants-to-spread>)                                       | Hard    |        | [solution](<_1956. Minimum Time For K Virus Variants to Spread.md>)                    | java        | Jun 28, 2026    |
 | 2106 | [Maximum Fruits Harvested After at Most K Steps](<https://leetcode.com/problems/maximum-fruits-harvested-after-at-most-k-steps>)                                 | Hard    |        | [solution](<_2106. Maximum Fruits Harvested After at Most K Steps.md>)                 | java        | Jul 18, 2026    |
 | 2156 | [Find Substring With Given Hash Value](<https://leetcode.com/problems/find-substring-with-given-hash-value>)                                                     | Hard    |        | [solution](<_2156. Find Substring With Given Hash Value.md>)                           | java        | Aug 16, 2026    |

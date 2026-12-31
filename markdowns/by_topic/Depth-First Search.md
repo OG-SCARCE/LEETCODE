@@ -1,4 +1,4 @@
-# [Depth-First Search](<https://leetcode.com/tag/Depth-First-Search/>) (42 completed)
+# [Depth-First Search](<https://leetcode.com/tag/Depth-First-Search/>) (43 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -42,6 +42,7 @@
 | 1036 | [Escape a Large Maze](<https://leetcode.com/problems/escape-a-large-maze>)                                                                       | Hard    |                | [solution](<../_1036. Escape a Large Maze.md>)                                    | java        | Dec 04, 2026    |
 | 1466 | [Reorder Routes to Make All Paths Lead to the City Zero](<https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero>) | Medium  |                | [solution](<../_1466. Reorder Routes to Make All Paths Lead to the City Zero.md>) | java        | May 24, 2026    |
 | 1522 | [Diameter of N-Ary Tree](<https://leetcode.com/problems/diameter-of-n-ary-tree>)                                                                 | Medium  |                | [solution](<../_1522. Diameter of N-Ary Tree.md>)                                 | java        | Aug 03, 2026    |
+| 1916 | [Count Ways to Build Rooms in an Ant Colony](<https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony>)                         | Hard    |                | [solution](<../_1916. Count Ways to Build Rooms in an Ant Colony.md>)             | java        | Dec 31, 2026    |
 | 2265 | [Count Nodes Equal to Average of Subtree](<https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree>)                               | Medium  | Daily          | [solution](<../_2265. Count Nodes Equal to Average of Subtree.md>)                | java        | Jun 08, 2026    |
 | 3558 | [Number of Ways to Assign Edge Weights I](<https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i>)                               | Medium  |                | [solution](<../_3558. Number of Ways to Assign Edge Weights I.md>)                | java        | Jul 02, 2026    |
 | 3812 | [Minimum Edge Toggles on a Tree](<https://leetcode.com/problems/minimum-edge-toggles-on-a-tree>)                                                 | Hard    |                | [solution](<../_3812. Minimum Edge Toggles on a Tree.md>)                         | java        | Jul 28, 2026    |

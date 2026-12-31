@@ -1,4 +1,4 @@
-# [Tree](<https://leetcode.com/tag/Tree/>) (47 completed)
+# [Tree](<https://leetcode.com/tag/Tree/>) (48 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -45,6 +45,7 @@
 | 1022 | [Sum of Root To Leaf Binary Numbers](<https://leetcode.com/problems/sum-of-root-to-leaf-binary-numbers>)                                                 | Easy    |                | [solution](<../_1022. Sum of Root To Leaf Binary Numbers.md>)                        | java        | Sep 22, 2026    |
 | 1522 | [Diameter of N-Ary Tree](<https://leetcode.com/problems/diameter-of-n-ary-tree>)                                                                         | Medium  |                | [solution](<../_1522. Diameter of N-Ary Tree.md>)                                    | java        | Aug 03, 2026    |
 | 1617 | [Count Subtrees With Max Distance Between Cities](<https://leetcode.com/problems/count-subtrees-with-max-distance-between-cities>)                       | Hard    |                | [solution](<../_1617. Count Subtrees With Max Distance Between Cities.md>)           | java        | Aug 10, 2026    |
+| 1916 | [Count Ways to Build Rooms in an Ant Colony](<https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony>)                                 | Hard    |                | [solution](<../_1916. Count Ways to Build Rooms in an Ant Colony.md>)                | java        | Dec 31, 2026    |
 | 2236 | [Root Equals Sum of Children](<https://leetcode.com/problems/root-equals-sum-of-children>)                                                               | Easy    |                | [solution](<../_2236. Root Equals Sum of Children.md>)                               | java        | Jun 14, 2026    |
 | 2265 | [Count Nodes Equal to Average of Subtree](<https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree>)                                       | Medium  | Daily          | [solution](<../_2265. Count Nodes Equal to Average of Subtree.md>)                   | java        | Jun 08, 2026    |
 | 3558 | [Number of Ways to Assign Edge Weights I](<https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i>)                                       | Medium  |                | [solution](<../_3558. Number of Ways to Assign Edge Weights I.md>)                   | java        | Jul 02, 2026    |

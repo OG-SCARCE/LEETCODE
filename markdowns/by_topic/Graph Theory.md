@@ -1,4 +1,4 @@
-# [Graph Theory](<https://leetcode.com/tag/Graph-Theory/>) (9 completed)
+# [Graph Theory](<https://leetcode.com/tag/Graph-Theory/>) (10 completed)
 
 *[Back to top](<../../README.md>)*
 
@@ -11,6 +11,7 @@
 |  851 | [Loud and Rich](<https://leetcode.com/problems/loud-and-rich>)                                                                                   | Medium  |           | [solution](<../_851. Loud and Rich.md>)                                           | java        | Dec 29, 2026    |
 | 1129 | [Shortest Path with Alternating Colors](<https://leetcode.com/problems/shortest-path-with-alternating-colors>)                                   | Medium  |           | [solution](<../_1129. Shortest Path with Alternating Colors.md>)                  | java        | Sep 26, 2026    |
 | 1466 | [Reorder Routes to Make All Paths Lead to the City Zero](<https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero>) | Medium  |           | [solution](<../_1466. Reorder Routes to Make All Paths Lead to the City Zero.md>) | java        | May 24, 2026    |
+| 1916 | [Count Ways to Build Rooms in an Ant Colony](<https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony>)                         | Hard    |           | [solution](<../_1916. Count Ways to Build Rooms in an Ant Colony.md>)             | java        | Dec 31, 2026    |
 | 2714 | [Find Shortest Path with K Hops](<https://leetcode.com/problems/find-shortest-path-with-k-hops>)                                                 | Hard    |           | [solution](<../_2714. Find Shortest Path with K Hops.md>)                         | java        | Jun 06, 2026    |
 | 3435 | [Frequencies of Shortest Supersequences](<https://leetcode.com/problems/frequencies-of-shortest-supersequences>)                                 | Hard    |           | [solution](<../_3435. Frequencies of Shortest Supersequences.md>)                 | java        | May 30, 2026    |
 | 3608 | [Minimum Time for K Connected Components](<https://leetcode.com/problems/minimum-time-for-k-connected-components>)                               | Medium  |           | [solution](<../_3608. Minimum Time for K Connected Components.md>)                | java        | Jul 14, 2026    |
